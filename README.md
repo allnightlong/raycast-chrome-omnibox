@@ -1,5 +1,7 @@
 <h1><img src="media/header.svg" width="352" height="56" alt="Chrome Omnibox"></h1>
 
+> **Deprecated.** This extension is now part of [Browser History](https://raycast.com/crisboarna/browser-history) in the Raycast Store, as the **Open Site** command. Install it from there; this repository is no longer maintained.
+
 Your browser's address bar, one hotkey away — in [Raycast](https://www.raycast.com).
 
 ![Platforms: Windows and macOS](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)
